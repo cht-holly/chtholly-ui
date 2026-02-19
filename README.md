@@ -6,6 +6,35 @@ A comprehensive, production-ready React TypeScript template specifically designe
 
 Demo: https://ui.chtholly.co
 
+---
+
+## For AI Agents — Start Here
+
+**[`docs/INDEX.md`](./docs/INDEX.md)** — Complete component index with descriptions, file paths, and pointers to detailed docs. Read this first.
+
+```
+docs/
+  INDEX.md                   ← master index (start here)
+  components/
+    layout.md                ← NavBar, Logo, NavMenu, UserNav, Footer, LandingPage
+    features.md              ← ItemGrid, PersonalizationWizard + steps
+    gallery.md               ← PhotoGrid, PhotoHero
+    auth.md                  ← LoginForm
+    theme.md                 ← ThemeProvider, MultiThemeProvider, ThemeToggle
+    ui.md                    ← 11 shadcn/ui primitives + cn() utility
+  data/
+    types.md                 ← BaseItem, BaseFlowData, PhotoItem, all types
+    helpers.md               ← sampleItems, samplePhotos, helper functions
+  patterns/
+    adapting.md              ← 4-step playbook for any new industry
+    styling.md               ← Tailwind, CSS vars, dark mode, animations
+    composition.md           ← how components connect; routing; state
+```
+
+When in doubt, read the source — every component file has `AGENT INSTRUCTION` comments at the top.
+
+---
+
 ## 🤖 Why AI Agent-Friendly?
 
 - **Zero Configuration**: Ready to use immediately with modern tooling
